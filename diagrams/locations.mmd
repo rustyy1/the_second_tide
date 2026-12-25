@@ -1,0 +1,29 @@
+flowchart LR
+  deep_chamber["Deep Water-Control Chamber<br/>Kavale Khadi, Ratnagiri"]
+  fishing_jetty["Kavale Khadi Fishing Jetty<br/>Kavale Khadi, Ratnagiri"]
+  ice_plant["Matsya-Sahakari Cooperative Ice Plant<br/>Kavale Khadi, Ratnagiri"]
+  old_school["Kavale Khadi ZP Primary School<br/>Kavale Khadi, Ratnagiri"]
+  sawant_house["Sawant Ancestral House<br/>Kavale Khadi, Ratnagiri"]
+  shaila_house["Shaila Kulkarni's House<br/>Kavale Khadi, Ratnagiri"]
+  village_approach["Village Approach and Devchar Bend<br/>Kavale Khadi, Ratnagiri"]
+  water_chambers["Kharland Tidal Water Chambers<br/>Kavale Khadi, Ratnagiri"]
+  deep_chamber -->|"0.04h on foot"| water_chambers
+  fishing_jetty -->|"0.12h on foot"| sawant_house
+  fishing_jetty -->|"0.1h on foot"| old_school
+  fishing_jetty -->|"0.08h on foot"| ice_plant
+  ice_plant -->|"0.08h on foot"| fishing_jetty
+  ice_plant -->|"0.12h on foot"| old_school
+  ice_plant -->|"0.05h on foot"| water_chambers
+  old_school -->|"0.08h on foot"| shaila_house
+  old_school -->|"0.1h on foot"| fishing_jetty
+  old_school -->|"0.12h on foot"| ice_plant
+  sawant_house -->|"0.07h on foot"| village_approach
+  sawant_house -->|"0.03h on foot"| shaila_house
+  sawant_house -->|"0.12h on foot"| fishing_jetty
+  shaila_house -->|"0.08h on foot"| village_approach
+  shaila_house -->|"0.03h on foot"| sawant_house
+  shaila_house -->|"0.08h on foot"| old_school
+  village_approach -->|"0.07h on foot"| sawant_house
+  village_approach -->|"0.08h on foot"| shaila_house
+  water_chambers -->|"0.05h on foot"| ice_plant
+  water_chambers -->|"0.04h on foot"| deep_chamber

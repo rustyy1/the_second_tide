@@ -1,0 +1,21 @@
+flowchart LR
+  aarav_sawant["Aarav Sawant"]
+  ganpat_parab["Ganpat Parab"]
+  lata_sawant["Lata Sawant"]
+  mugdha_sawant["Mugdha Sawant"]
+  shaila_kulkarni["Shaila Kulkarni"]
+  vilas_sawant["Vilas Sawant"]
+  aarav_sawant ===|"sibling"| mugdha_sawant
+  aarav_sawant -.-|"neighbor"| shaila_kulkarni
+  aarav_sawant -.-|"acquaintance"| ganpat_parab
+  ganpat_parab -.-|"coworker"| vilas_sawant
+  lata_sawant ===|"spouse"| vilas_sawant
+  lata_sawant ==>|"parent"| aarav_sawant
+  lata_sawant ==>|"parent"| mugdha_sawant
+  lata_sawant -.-|"friend"| shaila_kulkarni
+  mugdha_sawant -.-|"neighbor"| shaila_kulkarni
+  shaila_kulkarni -.-|"neighbor"| vilas_sawant
+  vilas_sawant ==>|"parent"| aarav_sawant
+  vilas_sawant ==>|"parent"| mugdha_sawant
+  classDef deceased stroke-dasharray: 4 4,color:#888
+  class lata_sawant deceased

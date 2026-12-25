@@ -1,0 +1,31 @@
+flowchart LR
+  chapter_01["1. Prologue#58; The Return"]
+  chapter_02["2. Chapter 1#58; The House That Remembers"]
+  chapter_03["3. Chapter 2#58; The Last Tide"]
+  chapter_04["4. Chapter 3#58; The School Without Children"]
+  chapter_05["5. Chapter 4#58; The Ice That Never Melts"]
+  chapter_06["6. Chapter 5#58; What Shaila Remembers"]
+  chapter_07["7. Chapter 6#58; Below the Waterline"]
+  chapter_08["8. Chapter 7#58; The Second Tide"]
+  chapter_09["9. Chapter 8A#58; The Release"]
+  chapter_10["10. Chapter 8B#58; The Return"]
+  chapter_11["11. Chapter 8C#58; The Silence"]
+  chapter_01 ~~~ chapter_02
+  chapter_02 ~~~ chapter_03
+  chapter_03 ~~~ chapter_04
+  chapter_04 ~~~ chapter_05
+  chapter_05 ~~~ chapter_06
+  chapter_06 ~~~ chapter_07
+  chapter_07 ~~~ chapter_08
+  chapter_08 ~~~ chapter_09
+  chapter_09 ~~~ chapter_10
+  chapter_10 ~~~ chapter_11
+  chapter_05 -->|"Drainage Schematic KK-WC-03"| chapter_07
+  chapter_03 -->|"Khaki Thread on Cracked Lantern"| chapter_08
+  chapter_04 -->|"Chalk Waterline and Three Drawings"| chapter_08
+  chapter_05 -->|"Sheared Cotter-Pin Carbon Slip"| chapter_08
+  chapter_05 -->|"Spliced Loop Cassette Deck"| chapter_08
+  chapter_02 -.->|"Locked Surface Culvert Padlock (red herring)"| chapter_08
+  chapter_01 -->|"Tape 01 Warning Voice"| chapter_08
+  chapter_03 -.->|"Uncollected Trawler Mooring Rope (red herring)"| chapter_05
+  chapter_02 -->|"Wall Clock Stopped at 19#58;30"| chapter_06
